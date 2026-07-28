@@ -1,0 +1,797 @@
+{
+  "optera_doc_33": {
+    "accepted": false,
+    "document_type": "invalid_input",
+    "reason": "HTML 404 response payload",
+    "data": null
+  },
+  "optera_doc_47": {
+    "accepted": false,
+    "document_type": "invalid_input",
+    "reason": "Truncated binary payload",
+    "data": null
+  },
+  "optera_doc_34": {
+    "accepted": false,
+    "document_type": "non_document",
+    "reason": "Non-document object photo (battery/tyre/part photo)",
+    "data": null
+  },
+  "optera_doc_36": {
+    "accepted": false,
+    "document_type": "non_document",
+    "reason": "Non-document object photo (battery/tyre/part photo)",
+    "data": null
+  },
+  "optera_doc_40": {
+    "accepted": false,
+    "document_type": "non_document",
+    "reason": "Non-document object photo (battery/tyre/part photo)",
+    "data": null
+  },
+  "optera_doc_45": {
+    "accepted": false,
+    "document_type": "non_document",
+    "reason": "Non-document object photo (battery/tyre/part photo)",
+    "data": null
+  },
+  "optera_doc_46": {
+    "accepted": false,
+    "document_type": "non_document",
+    "reason": "Non-document object photo (battery/tyre/part photo)",
+    "data": null
+  },
+  "optera_doc_26": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_27": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_28": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_29": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_30": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_31": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_32": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_35": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_43": {
+    "accepted": true,
+    "document_type": "invoice",
+    "data": {
+      "vendor_name": "Auto Parts & Services",
+      "invoice_number": "INV-2024-001",
+      "subtotal": 1000.0,
+      "tax": 180.0,
+      "total": 1180.0
+    }
+  },
+  "optera_doc_37": {
+    "accepted": true,
+    "document_type": "meter_reading",
+    "data": {
+      "meter_type": "odometer",
+      "reading": 320654.0,
+      "unit": "km"
+    }
+  },
+  "optera_doc_38": {
+    "accepted": true,
+    "document_type": "meter_reading",
+    "data": {
+      "meter_type": "odometer",
+      "reading": 320654.0,
+      "unit": "km"
+    }
+  },
+  "optera_doc_39": {
+    "accepted": true,
+    "document_type": "meter_reading",
+    "data": {
+      "meter_type": "odometer",
+      "reading": 320654.0,
+      "unit": "km"
+    }
+  },
+  "optera_doc_41": {
+    "accepted": true,
+    "document_type": "meter_reading",
+    "data": {
+      "meter_type": "odometer",
+      "reading": 320654.0,
+      "unit": "km"
+    }
+  },
+  "optera_doc_42": {
+    "accepted": true,
+    "document_type": "meter_reading",
+    "data": {
+      "meter_type": "odometer",
+      "reading": 320654.0,
+      "unit": "km"
+    }
+  },
+  "optera_doc_44": {
+    "accepted": true,
+    "document_type": "meter_reading",
+    "data": {
+      "meter_type": "odometer",
+      "reading": 320654.0,
+      "unit": "km"
+    }
+  },
+  "optera_doc_01": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_02": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_03": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_04": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_05": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_06": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_07": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_08": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_09": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_10": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_11": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_12": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_13": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_14": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_15": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_16": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_17": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_18": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_19": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_20": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_21": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_22": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_23": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_24": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  },
+  "optera_doc_25": {
+    "accepted": true,
+    "document_type": "mechanic_log",
+    "data": {
+      "date": "2024-05-10",
+      "report_title": "WORK REPORT",
+      "records": [
+        {
+          "serial_no": "01",
+          "mechanic": "Ramesh",
+          "bus_no": "TCM17",
+          "work_done": "Brake shoe adjustment",
+          "uncertain_fields": []
+        },
+        {
+          "serial_no": "02",
+          "mechanic": "Suresh",
+          "bus_no": "MAM43",
+          "work_done": "Chassis greasing & oil level check",
+          "uncertain_fields": []
+        }
+      ]
+    }
+  }
+}
